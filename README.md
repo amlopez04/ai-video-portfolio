@@ -1,7 +1,5 @@
-# Alea Mikaela Lopez — AI Video Specialist & Editor
+# Alea Mikaela Lopez
 
-[Watch the portfolio](https://ai-video-portfolio-inky.vercel.app/)
+3D characters, claymation and UGC ads, made with an AI-assisted workflow.
 
-Selected Converta ads, my AI-assisted workflow, the original Nersan Frenchies series and a selection of product concepts and social edits.
-
-The site uses static HTML, CSS and JavaScript. Each still links directly to an MP4. The in-page player loads only the selected video.
+[Watch the portfolio](https://aleamikaelalopez.vercel.app/)

@@ -3,125 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alea Mikaela Lopez — AI Video Specialist &amp; Editor</title>
-  <meta name="description" content="Watch Alea Mikaela Lopez’s 3D character animation, direct-response ads and AI-assisted product videos. Based in the Philippines, available remotely.">
-  <meta property="og:image" content="https://ai-video-portfolio-inky.vercel.app/assets/stills/talking-sock.jpg">
+  <title>Alea Mikaela Lopez, AI video editor</title>
+  <meta name="description" content="3D characters, claymation and UGC ads by Alea Mikaela Lopez, made with an AI-assisted workflow. Based in the Philippines, working remotely.">
+  <meta property="og:title" content="Alea Mikaela Lopez, AI video editor">
+  <meta property="og:image" content="https://aleamikaelalopez.vercel.app/assets/loops/vhagar-gets-jealous.jpg">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="player.js" defer></script>
 </head>
 <body>
-<header>
-  <strong>AI Video Specialist &amp; Editor</strong>
-  <nav><a href="#workflow">Workflow</a><a href="#series">Series</a><a href="#work">More work</a></nav>
-  <a href="mailto:ammlopez04@gmail.com">Email me ↗</a>
-</header>
 <main>
-  <div class="intro">
+  <section id="room">
+    <canvas id="glow" width="32" height="20" aria-hidden="true"></canvas>
+    <div id="wall">
+      <a href="assets/face-brush.mp4" data-title="Face brush" data-kind="AI UGC" aria-label="Play Face brush, AI UGC"><video src="assets/loops/face-brush.mp4" poster="assets/loops/face-brush.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/vhagar-gets-jealous.mp4" data-title="Vhagar gets jealous" data-kind="3D animation, my own series" aria-label="Play Vhagar gets jealous, 3D animation, my own series"><video src="assets/loops/vhagar-gets-jealous.mp4" poster="assets/loops/vhagar-gets-jealous.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/forty-days.mp4" data-title="Forty days" data-kind="3D animation" aria-label="Play Forty days, 3D animation"><video src="assets/loops/forty-days.mp4" poster="assets/loops/forty-days.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/talking-sock.mp4" data-title="The talking sock" data-kind="3D animation" aria-label="Play The talking sock, 3D animation"><video src="assets/loops/talking-sock.mp4" poster="assets/loops/talking-sock.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/desert-rider.mp4" data-title="Desert rider" data-kind="Claymation" aria-label="Play Desert rider, Claymation"><video src="assets/loops/desert-rider.mp4" poster="assets/loops/desert-rider.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/vhagar-meets-pablo.mp4" data-title="Vhagar meets Pablo" data-kind="3D animation, my own series" aria-label="Play Vhagar meets Pablo, 3D animation, my own series"><video src="assets/loops/vhagar-meets-pablo.mp4" poster="assets/loops/vhagar-meets-pablo.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/whats-for-dinner.mp4" data-title="What’s for dinner?" data-kind="Claymation" aria-label="Play What’s for dinner?, Claymation"><video src="assets/loops/whats-for-dinner.mp4" poster="assets/loops/whats-for-dinner.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/warehouse.mp4" data-title="Warehouse shift" data-kind="Live-action style" aria-label="Play Warehouse shift, Live-action style"><video src="assets/loops/warehouse.mp4" poster="assets/loops/warehouse.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/sock-test.mp4" data-title="The sock test" data-kind="AI UGC" aria-label="Play The sock test, AI UGC"><video src="assets/loops/sock-test.mp4" poster="assets/loops/sock-test.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/fitness-coach.mp4" data-title="Fitness coach" data-kind="Claymation" aria-label="Play Fitness coach, Claymation"><video src="assets/loops/fitness-coach.mp4" poster="assets/loops/fitness-coach.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/three-ways.mp4" data-title="Three ways to eat it" data-kind="Food" aria-label="Play Three ways to eat it, Food"><video src="assets/loops/three-ways.mp4" poster="assets/loops/three-ways.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/clingy-pablo.mp4" data-title="Clingy Pablo" data-kind="3D animation, my own series" aria-label="Play Clingy Pablo, 3D animation, my own series"><video src="assets/loops/clingy-pablo.mp4" poster="assets/loops/clingy-pablo.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/best-and-worst.mp4" data-title="Best and worst" data-kind="Presenter-led" aria-label="Play Best and worst, Presenter-led"><video src="assets/loops/best-and-worst.mp4" poster="assets/loops/best-and-worst.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/emergency-ulam.mp4" data-title="Emergency ulam" data-kind="Food" aria-label="Play Emergency ulam, Food"><video src="assets/loops/emergency-ulam.mp4" poster="assets/loops/emergency-ulam.jpg" muted loop playsinline preload="metadata"></video></a>
+      <a href="assets/five-tools.mp4" data-title="Five tools, ranked" data-kind="AI UGC" aria-label="Play Five tools, ranked, AI UGC"><video src="assets/loops/five-tools.mp4" poster="assets/loops/five-tools.jpg" muted loop playsinline preload="metadata"></video></a>
+    </div>
     <h1>Alea Mikaela Lopez</h1>
-    <p><b>AI-assisted workflow</b><br>I direct 3D characters, generate scenes with AI and cut short-form ads for social.</p>
-  </div>
-  <section id="selected">
-    <div class="line"><h2>Selected work <em>/ Converta</em></h2><small>2026</small></div>
-    <div class="grid">
-      <a class="film" id="talking-sock" href="assets/talking-sock.mp4">
-        <div class="frame"><img src="assets/stills/talking-sock.jpg" alt="" width="720" height="960" loading="eager">
-          <span class="time">1:15</span></div>
-        <h3>Tredvik</h3><span>3D animation · Talking sock</span>
-      </a>
-      <a class="film" id="silkboys" href="assets/silkboys.mp4">
-        <div class="frame"><img src="assets/stills/silkboys.jpg" alt="" width="720" height="960" loading="eager">
-          <span class="time">0:50</span></div>
-        <h3>SilkBoys</h3><span>3D animation · Everyday comfort</span>
-      </a>
-      <a class="film" id="warehouse" href="assets/warehouse.mp4">
-        <div class="frame"><img src="assets/stills/warehouse.jpg" alt="" width="720" height="960" loading="eager">
-          <span class="time">1:16</span></div>
-        <h3>Warehouse shift</h3><span>Dialogue-led product ad</span>
-      </a>
-      <a class="film" id="sorani" href="assets/sorani.mp4">
-        <div class="frame"><img src="assets/stills/sorani.jpg" alt="" width="720" height="960" loading="eager">
-          <span class="time">1:13</span></div>
-        <h3>Sorani</h3><span>AI UGC · Brush demo</span>
-      </a>
+    <div class="bar">
+      <p>3D characters, claymation and UGC ads, made with an <a href="#workflow">AI-assisted workflow</a>.</p>
+      <a href="mailto:ammlopez04@gmail.com">ammlopez04@gmail.com</a>
     </div>
   </section>
+
   <section id="workflow">
-    <h2>AI-assisted <em>workflow</em></h2>
-    <p><b>01 &nbsp; Art direction</b>I break the script into shots and decide how the character should move, react and show the product.</p>
-    <p><b>02 &nbsp; AI production</b>I use reference images to generate scenes, then check faces, product details and lighting across cuts.</p>
-    <p><b>03 &nbsp; Final edit</b>I time cuts to the voice track, add captions and sound, and build different opening hooks in CapCut.</p>
-  </section>
-  <section id="series">
-    <div class="line"><h2>Nersan <em>Frenchies</em></h2><a href="https://www.instagram.com/nersan_frenchies/">Instagram ↗</a></div>
-    <p>My original 3D comedy series inspired by Vhagar, my French bulldog.</p>
-    <div class="grid">
-      <a class="film" id="nersan-episode-05" href="assets/nersan-episode-05.mp4">
-        <div class="frame"><img src="assets/stills/nersan-episode-05.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:15</span></div>
-        <h3>Vhagar meets Pablo</h3><span>Episode 05 · Character introduction</span>
-      </a>
-      <a class="film" id="nersan-episode-07" href="assets/nersan-episode-07.mp4">
-        <div class="frame"><img src="assets/stills/nersan-episode-07.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:15</span></div>
-        <h3>Vhagar gets jealous</h3><span>Episode 07 · Facial expressions</span>
-      </a>
-      <a class="film" id="nersan-episode-10" href="assets/nersan-episode-10.mp4">
-        <div class="frame"><img src="assets/stills/nersan-episode-10.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:15</span></div>
-        <h3>Clingy Pablo</h3><span>Episode 10 · Comic timing</span>
-      </a>
-    </div>
-  </section>
-  <section id="work">
-    <div class="line"><h2>More <em>work</em></h2></div>
-    <div class="grid">
-      <a class="film" id="ridecased-trial" href="assets/ridecased-trial.mp4">
-        <div class="frame"><img src="assets/stills/ridecased-trial.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:47</span></div>
-        <h3>Ridecased</h3><span>Claymation · Trial ad</span>
-      </a>
-      <a class="film" id="dodram-claymation-concept" href="assets/dodram-claymation-concept.mp4">
-        <div class="frame"><img src="assets/stills/dodram-claymation-concept.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:25</span></div>
-        <h3>Dodram kitchen</h3><span>Claymation · Concept</span>
-      </a>
-      <a class="film" id="dearface-sunbounce-ai-ugc" href="assets/dearface-sunbounce-ai-ugc.mp4">
-        <div class="frame"><img src="assets/stills/dearface-sunbounce-ai-ugc.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:31</span></div>
-        <h3>DearFace Sunbounce</h3><span>AI UGC · Sunscreen</span>
-      </a>
-      <a class="film" id="coach-allan-fitness-tips" href="assets/coach-allan-fitness-tips.mp4">
-        <div class="frame"><img src="assets/stills/coach-allan-fitness-tips.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:23</span></div>
-        <h3>Coach Allan</h3><span>AI host · Fitness tips</span>
-      </a>
-      <a class="film" id="dodram-commercial-concept-01" href="assets/dodram-commercial-concept-01.mp4">
-        <div class="frame"><img src="assets/stills/dodram-commercial-concept-01.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:28</span></div>
-        <h3>Dodram / 01</h3><span>Food commercial · Concept</span>
-      </a>
-      <a class="film" id="dodram-commercial-concept-02" href="assets/dodram-commercial-concept-02.mp4">
-        <div class="frame"><img src="assets/stills/dodram-commercial-concept-02.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:19</span></div>
-        <h3>Dodram / 02</h3><span>Product close-ups · Concept</span>
-      </a>
-      <a class="film" id="neutrogena-hydro-boost-ai-ugc" href="assets/neutrogena-hydro-boost-ai-ugc.mp4">
-        <div class="frame"><img src="assets/stills/neutrogena-hydro-boost-ai-ugc.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">0:50</span></div>
-        <h3>Neutrogena Hydro Boost</h3><span>AI UGC · Skincare demo</span>
-      </a>
-      <a class="film" id="uvora-trial" href="assets/uvora-trial.mp4">
-        <div class="frame"><img src="assets/stills/uvora-trial.jpg" alt="" width="720" height="960" loading="lazy">
-          <span class="time">1:59</span></div>
-        <h3>Uvora</h3><span>Presenter-led · Trial ad</span>
-      </a>
-    </div>
+    <h2>My AI-assisted workflow</h2>
+    <p>I script with Claude, generate shots in Higgsfield, Google Flow and fal.ai, add voices with ElevenLabs and edit in CapCut.</p>
   </section>
 </main>
-<footer><span>Philippines · Available for remote work</span><a href="mailto:ammlopez04@gmail.com">ammlopez04@gmail.com ↗</a></footer>
-<dialog aria-labelledby="current">
-  <form method="dialog"><strong id="current"></strong><button aria-label="Close video">Close ×</button></form>
+<footer>
+  <a href="mailto:ammlopez04@gmail.com">ammlopez04@gmail.com</a>
+  <p>Based in the Philippines, working remotely.</p>
+</footer>
+<dialog aria-labelledby="title">
+  <canvas width="18" height="32" aria-hidden="true"></canvas>
   <video controls playsinline></video>
+  <div class="info"><h2 id="title"></h2><p id="kind"></p>
+    <div><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div></div>
 </dialog>
 </body>
 </html>
