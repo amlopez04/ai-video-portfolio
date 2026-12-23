@@ -1,12 +1,7 @@
-# Alea Mikaela Lopez — AI Video Portfolio
+# Alea Mikaela Lopez — AI Video Specialist & Editor
 
-Portfolio website featuring selected AI-assisted product videos, social content, and creative commercial concepts.
+[Watch the portfolio](https://ai-video-portfolio-inky.vercel.app/)
 
-## Portfolio focus
+Selected Converta ads, my AI-assisted workflow, the original Nersan Frenchies series and a selection of product concepts and social edits.
 
-- AI UGC and product videos
-- AI video concept development
-- Short-form editing
-- Creative commercial concepts
-
-Built as a responsive, recruiter-facing portfolio for remote AI Video Specialist roles and creative projects.
+The site uses static HTML, CSS and JavaScript. Each still links directly to an MP4. The in-page player loads only the selected video.
