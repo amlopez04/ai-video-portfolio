@@ -44,10 +44,10 @@ clips.forEach(clip => {
 });
 
 const glow = $('#glow').getContext('2d'), halo = $('dialog canvas').getContext('2d');
-const paint = (ctx, video, ease) => {
-  if (video.readyState < 2) return;
+const paint = (ctx, source, ease) => {
+  if (source.readyState < 2) return;
   ctx.globalAlpha = ease;
-  ctx.drawImage(video, 0, 0, ctx.canvas.width, ctx.canvas.height);
+  ctx.drawImage(source, 0, 0, ctx.canvas.width, ctx.canvas.height);
 };
 let frame = 0;
 function tick(t) {
@@ -62,14 +62,24 @@ function tick(t) {
 }
 requestAnimationFrame(tick);
 
-// Loops run only while they are on screen.
-const loops = new Map();
-const seen = new IntersectionObserver(entries => entries.forEach(({target, isIntersecting}) => {
-  if (target === room) inRoom = isIntersecting;
-  loops.get(target).forEach(v => isIntersecting && !calm ? v.play().catch(() => {}) : v.pause());
-}));
-loops.set(room, [...wall.querySelectorAll('video')]);
-loops.forEach((_, area) => seen.observe(area));
+// One video holds all fifteen loops in a 5 by 3 grid, so the browser decodes a single file.
+const reel = $('#reel'), tiles = clips.map(c => c.firstElementChild.getContext('2d'));
+function draw() {
+  if (reel.readyState < 2) return;
+  tiles.forEach((tile, i) => tile.drawImage(reel, i % 5 * 320, Math.floor(i / 5) * 568, 320, 568, 0, 0, 320, 568));
+}
+const eachFrame = reel.requestVideoFrameCallback
+  ? run => reel.requestVideoFrameCallback(run)
+  : run => setTimeout(() => requestAnimationFrame(run), 30);
+eachFrame(function next() { if (!reel.paused) draw(); eachFrame(next); });
+reel.addEventListener('loadeddata', draw);
+
+// The wall rests while it is off screen or a film is open.
+function rest() {
+  if (inRoom && !dialog.open && !calm) reel.play().catch(() => {});
+  else reel.pause();
+}
+new IntersectionObserver(([room]) => { inRoom = room.isIntersecting; rest(); }).observe(room);
 
 // Player
 function load(i) {
@@ -77,7 +87,7 @@ function load(i) {
   const clip = clips[current];
   $('#title').textContent = clip.dataset.title;
   $('#kind').textContent = clip.dataset.kind;
-  film.poster = clip.firstElementChild.poster;
+  film.poster = clip.getAttribute('href').replace('assets/', 'assets/loops/').replace('.mp4', '.jpg');
   film.src = clip.href;
   film.play().catch(() => {}); // Controls stay available if the browser blocks playback.
 }
@@ -94,7 +104,7 @@ clips.forEach((clip, i) => clip.addEventListener('click', e => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
   load(i);
-  morph(clip, () => dialog.showModal());
+  morph(clip, () => { dialog.showModal(); rest(); });
 }));
 const shut = () => morph(clips[current], () => dialog.close());
 $('#prev').onclick = () => load(current - 1);
@@ -106,4 +116,4 @@ dialog.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') load(current - 1);
   if (e.key === 'ArrowRight') load(current + 1);
 });
-dialog.addEventListener('close', () => { film.pause(); film.removeAttribute('src'); film.load(); });
+dialog.addEventListener('close', () => { film.pause(); film.removeAttribute('src'); film.load(); rest(); });
